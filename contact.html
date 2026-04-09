@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — KIDOS</title>
+  <meta name="description" content="Contactez KIDOS pour en savoir plus sur notre plateforme de gestion de garderies.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo"><img src="images/logo.png" alt="KIDOS"><span>KIDOS</span></a>
+      <span class="menu-toggle">&#9776;</span>
+      <nav>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="solutions.html">Solutions</a></li>
+          <li><a href="parents.html">Parents</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+          <li><a href="https://dev.kidos.ca" class="btn btn-orange">Se connecter</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-decor"><img src="images/Splash_Welocome@3x.png" alt=""></div>
+    <div class="container">
+      <h1><span class="cursive">Contactez</span>-nous</h1>
+      <p>Notre équipe est là pour répondre à toutes vos questions.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-form">
+          <h2>Envoyez-nous un <span class="cursive">message</span></h2>
+          <div id="form-success" style="display:none;background:#d4edda;color:#155724;padding:16px;border-radius:10px;margin-bottom:20px;">
+            Nous vous remercions de nous avoir contactés. Un membre de notre équipe vous contactera dans les plus brefs délais.
+          </div>
+          <form id="contact-form">
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+              <div class="form-group">
+                <label for="prenom">Prénom</label>
+                <input type="text" id="prenom" name="prenom" required>
+              </div>
+              <div class="form-group">
+                <label for="nom">Nom de famille</label>
+                <input type="text" id="nom" name="nom" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Adresse courriel</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label for="profil">Profil d'utilisateur</label>
+              <select id="profil" name="profil" required>
+                <option value="">Sélectionner...</option>
+                <option value="milieu-familial">Service de garde en milieu familial</option>
+                <option value="garderie-privee">Garderie privée</option>
+                <option value="cpe">Centre de Petite Enfance (CPE)</option>
+                <option value="parent">Parent</option>
+              </select>
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+              <div class="form-group">
+                <label for="milieu">Nom du milieu</label>
+                <input type="text" id="milieu" name="milieu">
+              </div>
+              <div class="form-group">
+                <label for="telephone">Téléphone</label>
+                <input type="tel" id="telephone" name="telephone">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="moment">Meilleur moment pour vous contacter</label>
+              <input type="text" id="moment" name="moment">
+            </div>
+            <div class="form-group">
+              <label for="message">Faites-nous part de vos questions</label>
+              <textarea id="message" name="message" rows="5"></textarea>
+            </div>
+            <button type="submit" class="btn btn-orange">Envoyer</button>
+          </form>
+        </div>
+        <div class="contact-info">
+          <h2>Nos <span class="cursive">coordonnées</span></h2>
+          <div class="contact-info-item">
+            <span class="icon">&#9993;</span>
+            <div>
+              <h4>Information et service à la clientèle</h4>
+              <p>kidos@kidos.ca</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="icon">&#9993;</span>
+            <div>
+              <h4>Support technique</h4>
+              <p>support@kidos.ca</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="icon">&#9742;</span>
+            <div>
+              <h4>Téléphone</h4>
+              <p>+1 418-905-2696</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="icon">&#128205;</span>
+            <div>
+              <h4>Adresse</h4>
+              <p>Québec (Québec), Canada</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <strong style="font-size:1.4rem;">KIDOS</strong>
+          <p>La plateforme qui révolutionne votre service éducatif et met l'enfant au coeur de ses activités.</p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/KidosCanada/" aria-label="Facebook">f</a>
+            <a href="https://www.youtube.com/channel/UC5QKDv1ew7VpvFbn3hFP-ug" aria-label="YouTube">&#9654;</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Liens utiles</h4>
+          <a href="index.html">Accueil</a>
+          <a href="solutions.html">Solutions</a>
+          <a href="parents.html">Parents</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-contact">
+          <h4>Nous joindre</h4>
+          <p>&#9993; kidos@kidos.ca</p>
+          <p>&#9993; support@kidos.ca</p>
+          <p>&#9742; +1 418-905-2696</p>
+          <p>Québec (Québec), Canada</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Les solutions KIDOS Inc. Tous droits réservés.</p>
+        <a href="privacy.html">Politique de confidentialité</a> |
+        <a href="terms.html">Conditions d'utilisation</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
