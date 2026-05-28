@@ -1,0 +1,4 @@
+
+# Claude Code: partager settings.json, ignorer les réglages perso/locaux
+.claude/*
+!.claude/settings.json
